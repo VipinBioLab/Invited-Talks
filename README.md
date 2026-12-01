@@ -24,6 +24,7 @@ I did my PhD at NIT Puducherry, working on AI for dermatological macro-images. I
 
 | Date | Event | Host | Material |
 |------|-------|------|----------|
+| 26 Oct 2026 | FDP: *AI-Driven Innovations in Medical Imaging* (talk: AI-Driven Skin Cancer Detection Using Medical Image Analysis and Deep Learning) | Department of Biomedical Engineering, [EASA College of Engineering and Technology](https://easacollege.com/) (ECET), Coimbatore, Tamil Nadu, India – online | [Folder](./FDP_ECET_AI-Driven%20Innovations%20in%20Medical%20Imaging/) |
 | 30 Nov 2026 | FDP: *Machine Learning – From Fundamentals to Emerging AI* (Day 1: ML Foundations – From Data to Evaluated Models) | St. Joseph's College of Engineering and Technology (SJCET), Palai, Keralam, India| [Folder](./FDP_SJCET%20Palai_Machine%20Learning%20%E2%80%93%20From%20Fundamentals%20to%20Emerging%20AI/) |
 
 ## Using the material
