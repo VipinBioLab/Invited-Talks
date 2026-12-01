@@ -24,7 +24,7 @@ I did my PhD at NIT Puducherry, working on AI for dermatological macro-images. I
 
 | Date | Event | Host | Material |
 |------|-------|------|----------|
-| 30 Nov 2026 | FDP: *Machine Learning – From Fundamentals to Emerging AI* (Day 1: ML Foundations – From Data to Evaluated Models) | St. Joseph's College of Engineering and Technology (SJCET), Palai – hybrid | [Folder](./FDP_SJCET%20Palai_Machine%20Learning%20%E2%80%93%20From%20Fundamentals%20to%20Emerging%20AI/) |
+| 30 Nov 2026 | FDP: *Machine Learning – From Fundamentals to Emerging AI* (Day 1: ML Foundations – From Data to Evaluated Models) | St. Joseph's College of Engineering and Technology (SJCET), Palai, Keralam, India – hybrid | [Folder](./FDP_SJCET%20Palai_Machine%20Learning%20%E2%80%93%20From%20Fundamentals%20to%20Emerging%20AI/) |
 
 ## Using the material
 
